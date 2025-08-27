@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <title>QR Code Verification Report</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #fff;
+      padding: 20px;
+      direction: ltr;
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .top-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .logo {
+      text-align: left;
+    }
+    .header {
+      background-color: #d3d3d3;
+      padding: 10px;
+      font-weight: bold;
+      text-align: center;
+      margin-top: 10px;
+      font-size: 18px;
+      line-height: 1.5;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 0;
+    }
+    td {
+      padding: 10px;
+      border-bottom: 1px solid #e0e0e0;
+      text-align: left;
+      direction: ltr;
+    }
+    tr:nth-child(even) {
+      background-color: #f9f9f9;
+    }
+    .label {
+      font-weight: bold;
+      width: 30%;
+    }
+    .result.accepted {
+      font-weight: normal;
+      color: black;
+    }
+    .result.rejected {
+      font-weight: bold;
+      color: red;
+    }
+    .footer {
+      margin-top: 30px;
+      font-size: 14px;
+      text-align: left;
+    }
+    .footer strong {
+      display: block;
+      text-align: left; /* Contact Us أقصى اليسار */
+      margin-bottom: 10px;
+    }
+    .contact-row {
+      display: flex;
+      justify-content: space-between; /* توزيع العناصر أفقياً */
+      align-items: center; /* محاذاة رأسية صحيحة */
+      margin-bottom: 5px;
+      flex-wrap: nowrap; /* منع التفاف العناصر تحت بعضها */
+    }
+    .contact-row span {
+      white-space: nowrap; /* اجعل النص لا يلتف */
+    }
+    .email a {
+      color: blue;
+      text-decoration: none;
+    }
+    .powered, .footer-logo {
+      text-align: right; /* أقصى اليمين */
+      margin-top: 5px;
+    }
+    @media print {
+      body {
+        background: #fff;
+        color: #000;
+      }
+      a { text-decoration: none; color: black; }
+    }
+  </style>
+</head>
+<body>
+  <!-- الشعار الأعلى -->
+  <div class="top-bar">
+    <div class="logo">
+      <img src="https://i.imgur.com/X6frcbt.png" alt="ASTRON Logo" width="170">
+    </div>
+  </div>
+
+  <!-- العنوان -->
+  <div class="header">
+    QR Code Verification Report <br>
+    This QR code authenticated and the result are as below
+  </div>
+  
+  <!-- التفاصيل -->
+  <table>
+    <tr>
+      <td class="label">Client Name</td>
+      <td>Yamko United Contracting company</td>
+    </tr>
+    <tr>
+      <td class="label">Job Number</td>
+      <td>REQ-KSA-2025-019735</td>
+    </tr>
+    <tr>
+      <td class="label">Name</td>
+      <td>2346</td>
+    </tr>
+    <tr>
+      <td class="label">Certificate Number</td>
+      <td>KSA-LFT-2025-09896</td>
+    </tr>
+    <tr>
+      <td class="label">Date</td>
+      <td>14-05-2025</td>
+    </tr>
+    <tr>
+      <td class="label">Due Date</td>
+      <td>13-05-2026</td>
+    </tr>
+    <tr>
+      <td class="label">Result</td>
+      <td class="result accepted">ACCEPTED</td>
+    </tr>
+  </table>
+
+  <!-- Footer -->
+  <div class="footer">
+    <strong>Contact Us</strong>
+
+    <div class="contact-row">
+      <span>Office: UAE</span>
+      <span>T: +971 2 575 9223</span>
+      <span>F:                </span>
+      <span class="email">Email: <a href="mailto:astron-UAE@astrongroup.com">astron-UAE@astrongroup.com</a></span>
+    </div>
+
+    <div class="contact-row">
+      <span>Office: KSA</span>
+      <span>T: +966138304714</span>
+      <span>F:              </span>
+      <span class="email">Email: <a href="mailto:astron-saudi@astrongroup.com">astron-saudi@astrongroup.com</a></span>
+    </div>
+
+    <div class="contact-row">
+      <span>Office: Qatar</span>
+      <span>T: +974 44885217</span>
+      <span>F:              </span>
+      <span class="email">Email: <a href="mailto:astron-qatar@astrongroup.com">astron-qatar@astrongroup.com</a></span>
+    </div>
+
+    <div class="contact-row">
+      <span>Office: Oman</span>
+      <span>T: +968 2449 8006</span>
+      <span>F:               </span>
+      <span class="email">Email: <a href="mailto:astron-oman@astrongroup.com">astron-oman@astrongroup.com</a></span>
+    </div>
+
+    <div style="text-align: right; margin-top: 10px;">
+      <div class="powered">
+        Powered by Qwikspec
+      </div>
+      <div class="footer-logo">
+        <img src="https://i.imgur.com/pjJvf2i.png" alt="ASTRON Logo" width="140">
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // حماية بسيطة: منع كليك يمين ومنع النسخ
+    document.addEventListener("contextmenu", e => e.preventDefault());
+    document.addEventListener("selectstart", e => e.preventDefault());
+  </script>
+</body>
+</html>
